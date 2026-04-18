@@ -1,0 +1,27 @@
+# Secrets
+.env
+*.env
+
+# Sessions / runtime data
+*.session
+*.session-journal
+owner_session.txt
+sudo_users.txt
+fetcher_stats.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Replit / OS
+.cache/
+.local/
+.pythonlibs/
+.upm/
+*.log
+
+# Heavy assets
+attached_assets/
